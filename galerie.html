@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Galerie — Isfaw Abrouch</title>
+  <meta name="description" content="Photos de randonnées dans le Haut Atlas, le M'Goun, le Saghro, l'Anti-Atlas et le désert marocain.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="galerie" data-titre="galerie.titre">
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1 data-i18n="galerie.titre"></h1>
+        <p data-i18n="galerie.sous"></p>
+      </div>
+    </section>
+    <div class="motif"></div>
+
+    <section>
+      <div class="container">
+        <div class="galerie" id="galerie"></div>
+        <p style="text-align:center;margin-top:2rem">
+          <a class="btn btn-ocre" href="https://instagram.com/isfaw___ab" target="_blank" rel="noopener" data-i18n="galerie.insta"></a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lb-fermer" aria-label="Fermer">×</button>
+    <button class="lb-prec" aria-label="Précédente">‹</button>
+    <img src="images/placeholder.svg" alt="">
+    <button class="lb-suiv" aria-label="Suivante">›</button>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/circuits.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

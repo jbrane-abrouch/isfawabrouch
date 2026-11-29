@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Circuits & randonnées — Isfaw Abrouch</title>
+  <meta name="description" content="Treks au Maroc avec Isfaw Abrouch : ascension du M'Goun, Toubkal, Aït Bouguemez, traversée du Jbel Saghro, Anti-Atlas, désert de Merzouga et VTT.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="circuits" data-titre="circuits.titre">
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1 data-i18n="circuits.titre"></h1>
+        <p data-i18n="circuits.sous"></p>
+      </div>
+    </section>
+    <div class="motif"></div>
+
+    <section>
+      <div class="container">
+        <div class="filtres" role="group">
+          <button class="actif" data-filtre="tous" data-i18n="cat.tous"></button>
+          <button data-filtre="montagne" data-i18n="cat.montagne"></button>
+          <button data-filtre="desert" data-i18n="cat.desert"></button>
+          <button data-filtre="vtt" data-i18n="cat.vtt"></button>
+        </div>
+        <div class="grille grille-3" id="liste-circuits"></div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true"><div class="modal-boite"></div></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/circuits.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

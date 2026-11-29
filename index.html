@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Isfaw Abrouch — Guide de montagne au Maroc</title>
+  <meta name="description" content="Isfaw Abrouch, guide de montagne berbère : randonnées et treks dans le Haut Atlas, le M'Goun, Aït Bouguemez, le Jbel Saghro, l'Anti-Atlas et le désert marocain.">
+  <meta property="og:title" content="Isfaw Abrouch — Guide de montagne au Maroc">
+  <meta property="og:description" content="Treks dans le Haut Atlas, M'Goun, Aït Bouguemez, Saghro et Anti-Atlas.">
+  <meta property="og:image" content="images/hero.jpg">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="accueil">
+
+  <main>
+    <!-- Héros -->
+    <section class="hero">
+      <div class="container">
+        <p class="surtitre" data-i18n="hero.surtitre"></p>
+        <h1 data-i18n="hero.titre"></h1>
+        <p data-i18n="hero.texte"></p>
+        <div class="boutons">
+          <a class="btn btn-ocre" href="circuits.html" data-i18n="hero.btn1"></a>
+          <a class="btn btn-whatsapp" href="#" data-wa target="_blank" rel="noopener" data-i18n="hero.btn2"></a>
+        </div>
+      </div>
+    </section>
+    <div class="motif"></div>
+
+    <!-- Pourquoi moi -->
+    <section>
+      <div class="container">
+        <div class="section-titre apparait">
+          <h2 data-i18n="atouts.titre"></h2>
+          <p data-i18n="atouts.sous"></p>
+        </div>
+        <div class="grille grille-4">
+          <div class="atout apparait"><div class="icone">🏔️</div><h3 data-i18n="atouts.1.t"></h3><p data-i18n="atouts.1.d"></p></div>
+          <div class="atout apparait"><div class="icone">👨‍👦</div><h3 data-i18n="atouts.2.t"></h3><p data-i18n="atouts.2.d"></p></div>
+          <div class="atout apparait"><div class="icone">🧭</div><h3 data-i18n="atouts.3.t"></h3><p data-i18n="atouts.3.d"></p></div>
+          <div class="atout apparait"><div class="icone">🍵</div><h3 data-i18n="atouts.4.t"></h3><p data-i18n="atouts.4.d"></p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Régions -->
+    <section class="fond-sable">
+      <div class="container">
+        <div class="section-titre apparait">
+          <h2 data-i18n="regions.titre"></h2>
+          <p data-i18n="regions.sous"></p>
+        </div>
+        <div class="grille grille-3">
+          <a class="region apparait" href="circuits.html#toubkal">
+            <img src="images/regions/haut-atlas.jpg" alt="Haut Atlas" loading="lazy">
+            <div class="texte"><h3 data-i18n="regions.hautatlas"></h3><p data-i18n="regions.hautatlas.d"></p></div>
+          </a>
+          <a class="region apparait" href="circuits.html#mgoun">
+            <img src="images/regions/mgoun.jpg" alt="M'Goun" loading="lazy">
+            <div class="texte"><h3 data-i18n="regions.mgoun"></h3><p data-i18n="regions.mgoun.d"></p></div>
+          </a>
+          <a class="region apparait" href="circuits.html#bouguemez">
+            <img src="images/regions/bouguemez.jpg" alt="Aït Bouguemez" loading="lazy">
+            <div class="texte"><h3 data-i18n="regions.bouguemez"></h3><p data-i18n="regions.bouguemez.d"></p></div>
+          </a>
+          <a class="region apparait" href="circuits.html#saghro">
+            <img src="images/regions/saghro.jpg" alt="Jbel Saghro" loading="lazy">
+            <div class="texte"><h3 data-i18n="regions.saghro"></h3><p data-i18n="regions.saghro.d"></p></div>
+          </a>
+          <a class="region apparait" href="circuits.html#anti-atlas">
+            <img src="images/regions/anti-atlas.jpg" alt="Anti-Atlas" loading="lazy">
+            <div class="texte"><h3 data-i18n="regions.antiatlas"></h3><p data-i18n="regions.antiatlas.d"></p></div>
+          </a>
+          <a class="region apparait" href="circuits.html#desert">
+            <img src="images/regions/desert.jpg" alt="Merzouga" loading="lazy">
+            <div class="texte"><h3 data-i18n="cat.desert"></h3><p>Merzouga · Erg Chebbi</p></div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Circuits mis en avant -->
+    <section>
+      <div class="container">
+        <div class="section-titre apparait"><h2 data-i18n="vedette.titre"></h2></div>
+        <div class="grille grille-3" id="circuits-vedette"></div>
+        <p style="text-align:center;margin-top:2rem">
+          <a class="btn btn-contour" href="circuits.html" data-i18n="vedette.tous"></a>
+        </p>
+      </div>
+    </section>
+
+    <!-- Appel à l'action -->
+    <section class="fond-cedre appel">
+      <div class="container apparait">
+        <h2 data-i18n="appel.titre"></h2>
+        <p data-i18n="appel.texte"></p>
+        <a class="btn btn-whatsapp" href="#" data-wa target="_blank" rel="noopener" data-i18n="appel.btn"></a>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/circuits.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

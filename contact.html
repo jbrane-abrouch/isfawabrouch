@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact — Isfaw Abrouch</title>
+  <meta name="description" content="Contactez Isfaw Abrouch, guide de montagne au Maroc, sur WhatsApp ou Instagram pour réserver votre trek.">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="contact" data-titre="contact.titre">
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <h1 data-i18n="contact.titre"></h1>
+        <p data-i18n="contact.sous"></p>
+      </div>
+    </section>
+    <div class="motif"></div>
+
+    <section>
+      <div class="container contact-grille">
+        <div id="canaux"></div>
+
+        <form class="formulaire" id="form-contact">
+          <h2 data-i18n="form.titre"></h2>
+          <p data-i18n="form.texte"></p>
+          <div class="champ">
+            <label for="f-nom" data-i18n="form.nom"></label>
+            <input id="f-nom" name="nom" required autocomplete="name">
+          </div>
+          <div class="champ">
+            <label for="f-circuit" data-i18n="form.circuit"></label>
+            <select id="f-circuit" name="circuit"></select>
+          </div>
+          <div class="deux-col">
+            <div class="champ">
+              <label for="f-date" data-i18n="form.date"></label>
+              <input id="f-date" name="date" type="date">
+            </div>
+            <div class="champ">
+              <label for="f-personnes" data-i18n="form.personnes"></label>
+              <input id="f-personnes" name="personnes" type="number" min="1" max="50" value="2">
+            </div>
+          </div>
+          <div class="champ">
+            <label for="f-message" data-i18n="form.message"></label>
+            <textarea id="f-message" name="message" rows="4"></textarea>
+          </div>
+          <button class="btn btn-whatsapp" type="submit" data-i18n="form.envoyer"></button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/circuits.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
